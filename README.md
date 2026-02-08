@@ -1,57 +1,34 @@
-# eBay Clone 🛒
+# eBay Clone (HTML & CSS)
 
-This project is a **static clone of the eBay website**, created using **HTML and CSS only**.  
-It is a frontend practice project focused on layout design and styling.
+This project is a **static clone of the eBay homepage**, created using only **HTML and CSS**.  
+It focuses on replicating the layout and visual design of eBay’s homepage for practice purposes.
 
----
+## Features
 
-## 📌 Project Information
+- eBay-style header and navigation
+- Homepage sections inspired by eBay
+- Structured layout using HTML5
+- Styled with CSS
 
-- **Project Name:** eBay Clone
-- **Project Type:** Frontend UI Clone
-- **Technologies Used:**  
-  - HTML5  
-  - CSS3
+## Technologies Used
 
----
+- HTML5
+- CSS3
 
-## ✨ Features
+## Limitations
 
-- Static homepage layout inspired by eBay
-- Navigation bar with logo and search section
-- Product listing sections with images and prices
-- Footer section with multiple links
-- CSS used for styling, alignment, and layout
+- Homepage only
+- Not responsive
+- No JavaScript or backend functionality
+- Buttons and links are non-functional
 
----
+## Preview
 
-## 🚫 Limitations
+![eBay Clone Preview](preview.png)
 
-- No responsiveness (desktop view only)
-- No JavaScript used
-- No backend or database
-- No dynamic functionality
+> This project is for educational purposes only and is not affiliated with eBay.
 
----
+## Author
 
-## 🎯 Objective
-
-The purpose of this project is to:
-- Practice HTML structure and semantic elements
-- Improve CSS layout and styling skills
-- Serve as a learning project
-
----
-
-## ⚠️ Disclaimer
-
-This project is created **for educational purposes only**.  
-All trademarks, logos, and design references belong to **eBay**.  
-No copyright infringement intended.
-
----
-
-## 👨‍💻 Author
-
-**Ashwin**
+- Ashwin  
 - GitHub: [Ashwin-here01](https://github.com/Ashwin-here01)
